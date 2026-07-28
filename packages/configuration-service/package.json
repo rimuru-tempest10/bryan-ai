@@ -1,0 +1,27 @@
+{
+  "name": "@bryan-ai/configuration-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Single source of truth for all Bryan AI configuration.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bryan-ai/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  }
+}

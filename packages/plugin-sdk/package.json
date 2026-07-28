@@ -1,0 +1,29 @@
+{
+  "name": "@bryan-ai/plugin-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public SDK for building Bryan AI plugins. Plugin developers depend on this — never on internal packages.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bryan-ai/shared": "workspace:*",
+    "@bryan-ai/event-bus": "workspace:*",
+    "@bryan-ai/logging": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  }
+}

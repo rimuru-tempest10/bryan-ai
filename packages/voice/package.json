@@ -3,5 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "Optional voice interaction layer (STT/TTS). Fully removable — core-agent must work without it.",
-  "main": "src/index.ts"
+  "main": "src/index.ts",
+  "devDependencies": {
+    "@types/node": "^22.20.1"
+  }
 }

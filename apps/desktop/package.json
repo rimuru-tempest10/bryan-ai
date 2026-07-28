@@ -1,0 +1,7 @@
+{
+  "name": "@bryan-ai/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Electron desktop shell — first consumer of the core-agent/memory/voice/vision/automation packages.",
+  "main": "src/index.ts"
+}

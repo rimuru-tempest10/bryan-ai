@@ -1,0 +1,7 @@
+{
+  "name": "@bryan-ai/vision",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Optional vision/screen-context layer. Fully removable.",
+  "main": "src/index.ts"
+}

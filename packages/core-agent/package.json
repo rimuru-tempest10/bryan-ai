@@ -1,0 +1,7 @@
+{
+  "name": "@bryan-ai/core-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reasoning core: intent parsing, planning, execution, explanation. No hard dependency on any host app (Electron, CLI, etc).",
+  "main": "src/index.ts"
+}

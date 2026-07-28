@@ -1,0 +1,7 @@
+{
+  "name": "@bryan-ai/memory-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Session, episodic, semantic, and work-environment memory. Exposes read/write interfaces consumed by core-agent.",
+  "main": "src/index.ts"
+}

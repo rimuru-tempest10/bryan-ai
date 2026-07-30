@@ -20,6 +20,7 @@
   "dependencies": {
     "@bryan-ai/shared": "workspace:*",
     "@bryan-ai/event-bus": "workspace:*",
+    "@bryan-ai/llm-runtime": "workspace:*",
     "@bryan-ai/logging": "workspace:*"
   },
   "devDependencies": {

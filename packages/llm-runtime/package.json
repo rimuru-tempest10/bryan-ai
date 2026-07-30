@@ -1,0 +1,24 @@
+{
+  "name": "@bryan-ai/llm-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Model-agnostic LLM inference boundary. Phase 1: Ollama adapter (Qwen3 8B). Swap the model by implementing ILLMRuntime — nothing else changes.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  }
+}

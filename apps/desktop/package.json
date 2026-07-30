@@ -2,9 +2,40 @@
   "name": "@bryan-ai/desktop",
   "version": "0.1.0",
   "private": true,
-  "description": "Electron desktop shell — first consumer of the core-agent/memory/voice/vision/automation packages.",
-  "main": "src/index.ts",
+  "description": "Bryan AI — Electron desktop shell. See ADR-001 and 03-Technology Stack.",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev":   "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "package": "electron-vite build && electron-builder"
+  },
+  "dependencies": {
+    "@bryan-ai/core-agent":            "workspace:*",
+    "@bryan-ai/configuration-service": "workspace:*",
+    "@bryan-ai/event-bus":             "workspace:*",
+    "@bryan-ai/llm-runtime":           "workspace:*",
+    "@bryan-ai/logging":               "workspace:*",
+    "@bryan-ai/memory-system":         "workspace:*",
+    "@bryan-ai/plugins-system":        "workspace:*",
+    "@bryan-ai/shared":                "workspace:*",
+    "@bryan-ai/voice":                 "workspace:*",
+    "@bryan-ai/vision":                "workspace:*",
+    "electron-updater": "^6.3.4"
+  },
   "devDependencies": {
-    "@types/node": "^22.20.1"
+    "@types/node":          "^22.0.0",
+    "@types/react":         "^18.3.3",
+    "@types/react-dom":     "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer":         "^10.4.20",
+    "electron":             "^31.0.0",
+    "electron-builder":     "^24.13.3",
+    "electron-vite":        "^2.3.0",
+    "postcss":              "^8.4.47",
+    "react":                "^18.3.1",
+    "react-dom":            "^18.3.1",
+    "tailwindcss":          "^3.4.14",
+    "typescript":           "^5.8.3"
   }
 }

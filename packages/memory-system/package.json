@@ -2,9 +2,29 @@
   "name": "@bryan-ai/memory-system",
   "version": "0.1.0",
   "private": true,
-  "description": "Session, episodic, semantic, and work-environment memory. Exposes read/write interfaces consumed by core-agent.",
-  "main": "src/index.ts",
+  "description": "Persistent memory for Bryan AI: SQLite (structured) + LanceDB (semantic vector search). ADR-011.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" } },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bryan-ai/shared": "workspace:*",
+    "@bryan-ai/event-bus": "workspace:*",
+    "@bryan-ai/logging": "workspace:*",
+    "better-sqlite3": "^9.6.0",
+    "@lancedb/lancedb": "^0.9.0"
+  },
   "devDependencies": {
-    "@types/node": "^22.20.1"
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  },
+  "notes": {
+    "electron-rebuild": "Run 'electron-rebuild -f -w better-sqlite3' after pnpm install when wiring into apps/desktop."
   }
 }

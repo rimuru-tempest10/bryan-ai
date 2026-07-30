@@ -1,0 +1,7 @@
+
+> @bryan-ai/configuration-service@0.1.0 lint C:\Users\HP PROBOOK\Downloads\bryan-ai\packages\configuration-service
+> eslint src
+
+'eslint' n’est pas reconnu en tant que commande interne
+ou externe, un programme exécutable ou un fichier de commandes.
+ ELIFECYCLE  Command failed with exit code 1.

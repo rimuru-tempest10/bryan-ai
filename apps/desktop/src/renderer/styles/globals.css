@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0E0E10;
+    color: #F0EEF8;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Scrollbar — minimal, themed */
+  ::-webkit-scrollbar       { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2A2A32; border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3A3A48; }
+
+  /* Selection */
+  ::selection { background: rgba(200, 184, 255, 0.25); color: #F0EEF8; }
+}
+
+@layer utilities {
+  .draggable    { -webkit-app-region: drag; }
+  .no-drag      { -webkit-app-region: no-drag; }
+
+  /* Accent glow on focus — the UI's signature element */
+  .focus-glow:focus-within {
+    box-shadow: 0 0 0 2px rgba(200, 184, 255, 0.4);
+    outline: none;
+  }
+
+  /* Typing cursor animation for "thinking" state */
+  .cursor-blink::after {
+    content: '▋';
+    animation: blink 1s step-end infinite;
+    color: #C8B8FF;
+    margin-left: 1px;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+  }
+}

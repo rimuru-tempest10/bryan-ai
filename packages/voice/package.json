@@ -2,9 +2,28 @@
   "name": "@bryan-ai/voice",
   "version": "0.1.0",
   "private": true,
-  "description": "Optional voice interaction layer (STT/TTS). Fully removable — core-agent must work without it.",
-  "main": "src/index.ts",
+  "description": "Voice interaction layer: STT (faster-whisper), TTS (Piper), wake-word detection. Phase 2.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bryan-ai/shared": "workspace:*",
+    "@bryan-ai/event-bus": "workspace:*",
+    "@bryan-ai/logging": "workspace:*"
+  },
   "devDependencies": {
-    "@types/node": "^22.20.1"
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
   }
 }

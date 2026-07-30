@@ -13,6 +13,7 @@ import type {
 import type { ILLMRuntime } from './intent/index.js';
 
 export * from './interfaces/index.js';
+export { modeManager, ModeManager } from './mode-manager/index.js';
 
 const logger = createLogger('core-agent');
 

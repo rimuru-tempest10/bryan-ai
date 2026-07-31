@@ -19,6 +19,11 @@ const bryanPackages = [
 export default defineConfig({
   main: {
     plugins: [externalizeDepsPlugin({ exclude: bryanPackages })],
+    build: {
+      rollupOptions: {
+        external: ['better-sqlite3'],
+      },
+    },
     resolve: {
       alias: { '@main': resolve('src/main') }
     }

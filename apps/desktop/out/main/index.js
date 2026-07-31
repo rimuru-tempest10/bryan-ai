@@ -5215,7 +5215,7 @@ class VectorStore {
   }
   async open(dbPath) {
     try {
-      const lancedb = await Promise.resolve().then(() => require("./index-BAILxv02.js")).then((n) => n.index);
+      const lancedb = await Promise.resolve().then(() => require("./index-BZhVtRu3.js")).then((n) => n.index);
       this.db = await lancedb.connect(dbPath);
       const existing = await this.db.tableNames();
       if (existing.includes(this.tableName)) {

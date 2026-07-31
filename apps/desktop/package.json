@@ -21,6 +21,7 @@
     "@bryan-ai/shared":                "workspace:*",
     "@bryan-ai/voice":                 "workspace:*",
     "@bryan-ai/vision":                "workspace:*",
+    "better-sqlite3": "^9.6.0",
     "electron-updater": "^6.3.4"
   },
   "devDependencies": {

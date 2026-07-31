@@ -186,7 +186,7 @@ app.whenReady().then(async () => {
   logger.info('Bryan AI desktop starting', { version: app.getVersion(), isDev });
 
   // Initialise memory (async) — app is usable before this resolves
-  initMemory().catch((err) => logger.error('Memory init failed', { err }));
+  await initMemory().catch((err) => logger.error('Memory init failed', { err }));
 
   createWindow();
 
